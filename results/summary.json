@@ -1,0 +1,16 @@
+{
+  "teams_public": 3784,
+  "teams_private": 3769,
+  "public_score": 0.95158,
+  "public_rank": 1279,
+  "private_score": 0.9486,
+  "private_rank": 727,
+  "private_rank_pct": 19.29,
+  "public_top50_score": 0.95825,
+  "private_top50_score": 0.94961,
+  "private_gap_to_top50": 0.00101,
+  "corr_public_private": 0.993,
+  "mean_drop_public_top50": 0.0136,
+  "mean_drop_all": 0.00461,
+  "our_drop": 0.00298
+}

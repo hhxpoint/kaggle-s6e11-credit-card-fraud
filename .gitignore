@@ -1,0 +1,20 @@
+# data & competition artifacts (not redistributed)
+data/
+lbfinal/
+lb_view.json
+lb_view.json.part
+*.zip
+
+# predictions (reproducible)
+preds/
+ds2/
+ds3/
+ds4/
+ds5/
+ds6/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

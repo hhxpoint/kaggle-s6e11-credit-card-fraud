@@ -1,0 +1,16 @@
+model,family,features,oof_auc,notes
+base1,lgbm,43 handcrafted,0.945583,LightGBM 64 leaves + hand interactions
+mlp1,mlp,raw 24,0.940701,plain MLP on quantile-transformed raw features
+vw1_glm,glm,96 views,0.949927,L2 logistic on 96-view matrix
+vw1_boost,lgbm,96 views,0.950617,LightGBM 4 leaves with GLM logit as init_score
+vw1_mlp,mlp,96 views,0.946070,MLP on 96-view matrix
+kg_glm_singlefold,glm,66 keys one-hot,0.949186,single fold only (fold 0)
+kg_lgb_singlefold,lgbm,66 key views,0.949538,single fold only (fold 0)
+public_17_lr_stack,mixed,17 models,0.951056,logistic stack over 17 public OOF models
+stack_k1,mixed,98 models,0.951506,best single member (gb_bag5)
+stack_k12,mixed,98 models,0.951490,equal-weight rank average of top 12
+stack_k98,mixed,98 models,0.950901,equal-weight rank average of all 98
+stack_family,mixed,9 families,0.951253,family average then ridge
+stack_lgb_nonlinear,mixed,25 models + raw,0.948493,LightGBM level-2 (overfits)
+own_only_blend,own,5 models,0.949591,rank average of our own five models
+final_submission,mixed,12 models,0.951500,submitted; public 0.95158 / private 0.94860
