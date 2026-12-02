@@ -135,6 +135,15 @@ python code/make_sub.py --K 12         # 生成 submission.csv
 | 2001+ | 1780 | 0.92989 | 0.92607 | −0.00381 |
 | **我们** | — | 0.95158 | **0.94860** | **−0.00298** |
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/kaggle-s6e11-credit-card-fraud" width="100%"></a>
+
+<sub>39 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 7. 参考与致谢
 
 本方案站在公开社区的肩膀上，明确标注来源：
